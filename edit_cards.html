@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BroncoCache - Edit Cards</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">BroncoCache</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="cards.html">Cards</a>
+        <a href="new_session">Study session</a>
+        <a class="active" href="edit_cards.html">Edit cards</a>
+      </nav>
+    </header>
+
+    <main class="app-shell">
+      <section class="page-header">
+        <div>
+          <p class="eyebrow">Library</p>
+          <h1>Build your deck</h1>
+          <p>Add subjects and cards, then refine them whenever you need to.</p>
+        </div>
+      </section>
+
+      <div class="grid-2">
+        <section class="panel">
+          <h2>New subject</h2>
+          <form id="subject-form">
+            <div class="field">
+              <label for="subject-name">Name</label>
+              <input id="subject-name" type="text" required>
+            </div>
+            <div class="field">
+              <label for="subject-description">Description</label>
+              <textarea id="subject-description" placeholder="Optional"></textarea>
+            </div>
+            <div class="field">
+              <label for="subject-color">Color</label>
+              <input id="subject-color" type="color" value="#0a7f66">
+            </div>
+            <button class="btn primary" type="submit">Add subject</button>
+          </form>
+
+          <h3>Subjects</h3>
+          <ul id="subject-list" class="subject-list"></ul>
+          <div id="subject-empty" class="empty-state">No subjects yet.</div>
+        </section>
+
+        <section class="panel">
+          <h2 id="card-form-title">New card</h2>
+          <form id="card-form">
+            <div class="field">
+              <label for="card-subject">Subject</label>
+              <select id="card-subject"></select>
+            </div>
+            <div class="field">
+              <label for="card-question">Question</label>
+              <textarea id="card-question" required></textarea>
+            </div>
+            <div class="field">
+              <label for="card-question-image">Question image URL</label>
+              <input id="card-question-image" type="url" placeholder="Optional">
+            </div>
+            <div class="field">
+              <label for="card-answer">Answer</label>
+              <textarea id="card-answer" required></textarea>
+            </div>
+            <div class="field">
+              <label for="card-answer-image">Answer image URL</label>
+              <input id="card-answer-image" type="url" placeholder="Optional">
+            </div>
+            <div class="button-row">
+              <button id="card-submit" class="btn primary" type="submit">Save card</button>
+              <button id="card-cancel" class="btn ghost" type="button" hidden>Cancel</button>
+            </div>
+          </form>
+        </section>
+      </div>
+
+      <section class="panel">
+        <h2>Cards</h2>
+        <div id="edit-card-list" class="card-list"></div>
+        <div id="edit-card-empty" class="empty-state">No cards yet.</div>
+      </section>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/edit_cards.js"></script>
+  </body>
+</html>

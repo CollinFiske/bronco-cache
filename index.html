@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BroncoCache - Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">BroncoCache</a>
+      <nav class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="cards.html">Cards</a>
+        <a href="new_session">Study session</a>
+        <a href="edit_cards.html">Edit cards</a>
+      </nav>
+    </header>
+
+    <main class="app-shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Study queue, simplified</p>
+          <h1>Study with a smoother rhythm.</h1>
+          <p>Build subjects, craft cards, and move through reviews with a calm, focused flow.</p>
+          <div class="button-row">
+            <a class="btn primary" href="new_session">Start a session</a>
+            <a class="btn ghost" href="edit_cards.html">Manage cards</a>
+          </div>
+        </div>
+        <div class="hero-panel reveal">
+          <div class="stat-grid">
+            <div class="stat-card">
+              <span class="stat-label">Subjects</span>
+              <span id="stat-subjects" class="stat-value">0</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Cards</span>
+              <span id="stat-cards" class="stat-value">0</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Due today</span>
+              <span id="stat-due" class="stat-value">0</span>
+            </div>
+          </div>
+          <div class="mini-list">
+            <h3>Next up</h3>
+            <ul id="next-up-list" class="next-up-list"></ul>
+            <p id="next-up-empty" class="muted">No cards due yet.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card-grid">
+        <div class="feature-card reveal">
+          <h3>Organize subjects</h3>
+          <p>Create focused subject groups with color cues that keep your deck clear.</p>
+        </div>
+        <div class="feature-card reveal">
+          <h3>Review on schedule</h3>
+          <p>Each card carries a next review date so sessions stay lightweight.</p>
+        </div>
+        <div class="feature-card reveal">
+          <h3>Keep momentum</h3>
+          <p>Track your daily pace and keep the rhythm steady across sessions.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/home.js"></script>
+  </body>
+</html>

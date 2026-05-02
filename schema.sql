@@ -1,0 +1,32 @@
+CREATE TABLE subjects (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+  description TEXT,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE cards (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  subject_id INTEGER NOT NULL REFERENCES subjects(id),
+  question TEXT NOT NULL,
+  question_image TEXT,
+  answer TEXT NOT NULL,
+  answer_image TEXT,
+  ease_factor REAL DEFAULT 2.5,
+  interval_days INTEGER DEFAULT 1,
+  next_review_date DATE DEFAULT CURRENT_DATE,
+  repetitions INTEGER DEFAULT 0,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE users (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  username TEXT NOT NULL,
+  current_card_id INTEGER REFERENCES cards(id),
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE dates (
+  day DATE PRIMARY KEY,
+  cards_studied INTEGER NOT NULL DEFAULT 0
+);
