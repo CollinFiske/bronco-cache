@@ -1,0 +1,14 @@
+node_modules/
+.next/
+*.db
+*.db-shm
+*.db-wal
+.env.local
+.env
+dist/
+out/
+build/
+*.log
+.DS_Store
+.vscode/
+.idea/

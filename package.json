@@ -1,0 +1,22 @@
+{
+  "name": "flashcard-study-app",
+  "version": "1.0.0",
+  "description": "A flashcard study app with Next.js and SQLite",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "import-csv": "node scripts/import-csv.js"
+  },
+  "dependencies": {
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "better-sqlite3": "^11.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^15.0.0"
+  }
+}
